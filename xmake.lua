@@ -29,7 +29,7 @@ add_rules("plugin.vsxmake.autoupdate")
 
 -- Static CRT: /MT (release), /MTd (debug). Applied at project scope so the vendored
 -- CommonLibF4 / commonlib-shared static libs are built with the same runtime.
-if is_mode("release") then
+if is_mode("release", "releasedbg") then
     set_runtimes("MT")
 else
     set_runtimes("MTd")
